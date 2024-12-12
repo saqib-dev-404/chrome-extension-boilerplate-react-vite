@@ -16,7 +16,7 @@
     "clean": "pnpm clean:bundle && pnpm clean:node_modules && pnpm clean:turbo",
     "genenrate-i8n": "node genenrate-i18n.mjs",
     "ready": "pnpm genenrate-i8n && node build.dev.mjs",
-    "build": "pnpm genenrate-i8n && node build.prod.mjs",
+    "build": "node init && pnpm genenrate-i8n && node build.prod.mjs",
     "lint": "eslint . --ext .ts,.tsx",
     "lint:fix": "pnpm lint --fix",
     "prettier": "prettier . --write --ignore-path ../../.prettierignore",

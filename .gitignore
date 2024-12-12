@@ -10,8 +10,6 @@
 **/dist-zip
 
 # env
-**/.env.*
-**/.env
 
 # etc
 .DS_Store
@@ -24,3 +22,4 @@ chrome-extension/public/manifest.json
 
 # vite timestamp (because of bug from lib, remove it after fix will have been realased)
 **/vite.config.mts.timestamp-*
+config.bat
